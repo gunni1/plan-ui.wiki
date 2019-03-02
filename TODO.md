@@ -4,4 +4,3 @@ Infra
     * nginx + UI
 
 Features
-* 
