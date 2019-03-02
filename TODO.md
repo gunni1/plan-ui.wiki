@@ -1,4 +1,3 @@
-* Dialog zur nur Read-Only-Ansicht für Pläne (ShowPlan)
-** Passende Darstellung bei Material finden
-** Übergang zur Bearbeitbaren Ansicht?
-* Neuen Button "Zu Favoriten Hinzufügen" und Löschen in der ShowPlan Componente
+* Plan-Liste generalisieren um sie sowohl für meine pläne als auch für favorisierte pläne verwenden zu können
+* Endpunkt: Alle Favoriten eines Benutzers (Besser im backend als im Frontend für jeden Plan einen Aufruf zu machen)
+
