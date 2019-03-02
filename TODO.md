@@ -1,4 +1,4 @@
-* Plan-Liste generalisieren um sie sowohl für meine pläne als auch für favorisierte pläne verwenden zu können
-* Endpunkt: Alle Favoriten eines Benutzers (Besser im backend als im Frontend für jeden Plan einen Aufruf zu machen)
-    * Besser einen neuen Endpunkt "isFavorite" bauen und der getFavorites aktuell liefert alle Pläne
-
+* Neue Componente als Kopie vom aktuellen My-Plans. Name: PlanList
+* Bekommt eine Liste von Plänen übergeben und zeigt diese einfach an
+* Aktuelles MyPlans bindet lediglich die Listenkomponente ein und besorgt die Daten
+* Neue Component MyFavorites was analog zur MyPlans die Daten besorgt und die Liste einbindet
